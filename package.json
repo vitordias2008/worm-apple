@@ -1,0 +1,16 @@
+{
+  "name": "apple-worm-online",
+  "version": "8.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server/index.cjs",
+    "test": "node --test test/*.test.cjs",
+    "build": "node --check server/index.cjs && node --check server/db.cjs && node --check api/index.mjs && node --check docs/engine.js && node --check docs/game.js && node --check docs/features.js && node --check docs/online.js && node --check docs/sw.js && node --check docs/pwa.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
